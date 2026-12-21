@@ -188,6 +188,7 @@ jobs:
       - name: Build kernel
         env:
           LTO: thin
+          MAKEFLAGS: "-j2"
         run: bash scripts/build.sh all
 
       - name: Package artifacts
